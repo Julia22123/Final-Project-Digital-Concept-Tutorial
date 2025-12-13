@@ -1,6 +1,6 @@
 [Homepage](README.md)  
 
-[Page 1](study.md)  
+[Page 1](learn.md)  
 
 [~~Quiz~~ Read This Page First](quiz.md)  
 
