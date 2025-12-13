@@ -2,6 +2,8 @@
 
 [Page 1](study.md)  
 
+[~~Quiz~~ Read This Page First](quiz.md)  
+
 # How to Take Care of Storage Devices
 The best practices to keep your data safe is to:  
 1. Keeping multiple copies.
