@@ -8,7 +8,7 @@ It’s the same for Magnetic tapes, Floppy disks, CDs/DVDs, Flash storages(USB, 
   
 There are two different types of digital storage:
 
-| Volatile storage | Non-Volatile Storage |
+| Volatile Storage | Non-Volatile Storage |
 | ------ | ----------- |
 | Loses data when powered off | Keeps data when powered off |
 | Temporary | Long-term |
