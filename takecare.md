@@ -7,7 +7,7 @@
 # How to Take Care of Storage Devices
 The best practices to keep your data safe is to:  
 1. Keeping multiple copies.
-> In case first one breaks or gets lost.
+> In case the first one breaks or gets lost.
 
 2. Check your data every 5-10 years
 > (By copying your data to refresh it).
