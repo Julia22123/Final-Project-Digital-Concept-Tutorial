@@ -1,4 +1,6 @@
-[Homepage](READ.md)
+[Homepage](READ.md)  
+
+[~~Page 2~~ Read This Page First](takecare.md)  
 
 # What is data storage?
 Saving information in a storage medium. Like **DNA** saving information about your hair color or how you take notes on **paper**.  
